@@ -1,12 +1,19 @@
 import React from "react";
 import { Link } from "react-router";
+
 function Header() {
   return (
     <div className="w-full flex items-center justify-between mb-5 lg:px-0 px-5">
       <div className="brandlogo">
-        <h1 className="text-purple-900 font-bold">Brand Name</h1>
+        <img
+          src="src/assets/BrandLogo.png"
+          className="h-15 w-30"
+          alt=""
+          srcset=""
+        />
       </div>
-      <ul className="lg:flex gap-10 hidden">
+
+      <ul className="lg:flex gap-10 hidden items-center">
         <li>
           <Link
             className="hover:text-purple-700 hover:duration-200 hover:font-bold"
