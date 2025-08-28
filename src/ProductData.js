@@ -21,13 +21,7 @@ const products = [
     price: 999,
     specification: "6.7-inch LTPO OLED, Google Tensor G3, 12GB RAM, 128GB storage, Triple rear camera setup"
   },
-  {
-    id: 4,
-    image: "https://images.unsplash.com/photo-1592899677977-9c10c23e4b34?w=300",
-    name: "OnePlus 12",
-    price: 799,
-    specification: "6.82-inch LTPO4 AMOLED, Snapdragon 8 Gen 3, 16GB RAM, 512GB storage, 50MP triple camera"
-  },
+
   {
     id: 5,
     image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=300",
@@ -35,7 +29,7 @@ const products = [
     price: 1099,
     specification: "6.73-inch LTPO AMOLED, Snapdragon 8 Gen 3, 16GB RAM, 512GB storage, Leica quad camera"
   },
-  
+
   // Laptops
   {
     id: 6,
@@ -72,7 +66,7 @@ const products = [
     price: 1399,
     specification: "14-inch WUXGA IPS display, Intel Core i7-1365U, 16GB RAM, 512GB SSD, Carbon fiber build"
   },
-  
+
   // Tablets
   {
     id: 11,
@@ -109,7 +103,7 @@ const products = [
     price: 399,
     specification: "11.5-inch OLED display, MediaTek Kompanio 1300T, 6GB RAM, 128GB storage, Quad speakers"
   },
-  
+
   // Smart Watches
   {
     id: 16,
@@ -146,7 +140,7 @@ const products = [
     price: 249,
     specification: "1.43-inch AMOLED display, 14-day battery life, 100+ workout modes, Health monitoring"
   },
-  
+
   // Headphones & Earbuds
   {
     id: 21,
@@ -183,7 +177,7 @@ const products = [
     price: 349,
     specification: "Adaptive Noise Cancellation, 60-hour battery, Audiophile sound, Smart Control app"
   },
-  
+
   // Gaming Consoles
   {
     id: 26,
@@ -220,7 +214,7 @@ const products = [
     price: 699,
     specification: "AMD Ryzen Z1 Extreme, 7-inch FHD touchscreen, 512GB SSD, Windows 11, Handheld gaming"
   },
-  
+
   // TVs
   {
     id: 31,
@@ -257,7 +251,7 @@ const products = [
     price: 799,
     specification: "65-inch 4K ULED, Quantum Color, Full Array Local Dimming, Google TV, Gaming mode"
   },
-  
+
   // Speakers
   {
     id: 36,
@@ -294,7 +288,7 @@ const products = [
     price: 279,
     specification: "Bluetooth speaker, Marshall signature sound, Multi-directional sound, Classic design"
   },
-  
+
   // Cameras
   {
     id: 41,
@@ -331,7 +325,7 @@ const products = [
     price: 399,
     specification: "5.3K60 video, HyperSmooth 6.0 stabilization, HDR photo/video, Waterproof to 33ft"
   },
-  
+
   // Smart Home Devices
   {
     id: 46,
@@ -368,7 +362,7 @@ const products = [
     price: 249,
     specification: "Auto-learning algorithm, Energy saving, Remote control, Works with Google Assistant"
   },
-  
+
   // Exercise Equipment
   {
     id: 51,
@@ -405,7 +399,7 @@ const products = [
     price: 945,
     specification: "Performance monitor PM5, Flywheel design, Adjustable footrests, Quick assembly"
   },
-  
+
   // Computer Accessories
   {
     id: 56,
@@ -442,7 +436,7 @@ const products = [
     price: 69,
     specification: "Webcam with privacy shutter, 1080p 30fps, Auto-focus, Dual stereo mics"
   },
-  
+
   // Power Banks & Chargers
   {
     id: 61,
@@ -479,7 +473,7 @@ const products = [
     price: 49,
     specification: "45W USB-C charger, Super Fast Charging 2.0, PPS technology, Compact design"
   },
-  
+
   // Drones
   {
     id: 66,
@@ -516,7 +510,7 @@ const products = [
     price: 699,
     specification: "4K HDR camera, 180° tilt gimbal, 25-min flight time, Zoom capabilities, Compact design"
   },
-  
+
   // VR Headsets
   {
     id: 71,
@@ -553,7 +547,7 @@ const products = [
     price: 999,
     specification: "130° field of view, 144Hz display, Finger tracking controllers, Off-ear audio"
   },
-  
+
   // Audio Equipment
   {
     id: 76,

@@ -43,6 +43,30 @@ const Product = () => {
 
   return (
     <div className="max-w-7xl mx-auto p-6">
+      <nav>
+        <label className="input">
+          <svg
+            className="h-[1em] opacity-50"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+          >
+            <g
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              strokeWidth="2.5"
+              fill="none"
+              stroke="currentColor"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </g>
+          </svg>
+          <input type="search" required placeholder="Search product name" />
+        </label>
+      </nav>{" "}
+      {/* Product Navbar End here */}
+
+      
       {/* Cards Grid */}
       <div className="grid lg:grid-cols-4 gap-y-2.5 gap-x-2.5 sm:grid-cols-1 md:grid-cols-2">
         {cardsToShow.map((card) => (
@@ -71,7 +95,6 @@ const Product = () => {
           </div>
         ))}
       </div>
-
       {/* Show/Hide Button */}
       {allCards.length > initialCardsCount && (
         <div className="text-center">
@@ -98,7 +121,7 @@ const Product = () => {
                 Show Less
               </>
             ) : (
-              <>
+              <div className="flex  items items-center gap-2 px-5">
                 <svg
                   className="w-4 h-4 mr-2"
                   fill="none"
@@ -112,19 +135,12 @@ const Product = () => {
                     d="M19 9l-7 7-7-7"
                   />
                 </svg>
-                See All ({allCards.length - initialCardsCount} more)
-              </>
+                See All
+              </div>
             )}
           </button>
         </div>
       )}
-
-      {/* Cards count indicator */}
-      <div className="text-center mt-4">
-        <p className="text-sm text-gray-500">
-          Showing {cardsToShow.length} of {allCards.length} cards
-        </p>
-      </div>
     </div>
   );
 };

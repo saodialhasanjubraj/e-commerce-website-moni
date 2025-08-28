@@ -3,6 +3,16 @@ import React from "react";
 function Footer() {
   return (
     <div>
+      {/* map using */}
+      <iframe className="mb-5"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57973.89340617782!2d90.35511966008646!3d24.748557068002786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37564f1007ad9b59%3A0x79a59cb060e32d6c!2sMymensingh!5e0!3m2!1sen!2sbd!4v1755392702698!5m2!1sen!2sbd"
+        width="100%"
+        height="450"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+
       <footer className="footer sm:footer-horizontal bg-base-200 text-base-content p-10 rounded-t-2xl">
         <aside>
           <p>
